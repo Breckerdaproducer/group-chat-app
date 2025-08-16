@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emoji Picker Example</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/emojionearea/3.4.2/emojionearea.min.css"
+    />
+  </head>
+  <body>
+    <h3>Emoji Picker Demo</h3>
+    <textarea
+      id="conversation-form-input"
+      placeholder="Type something here..."
+    ></textarea>
+
+    <!-- jQuery must be loaded BEFORE emojioneArea -->
+    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/emojionearea/3.4.2/emojionearea.min.js"></script>
+    <script type="text/javascript">
+      $(document).ready(function () {
+        $("#conversation-form-input").emojioneArea({
+          pickerPosition: "bottom",
+          tonesStyle: "bullet",
+        });
+      });
+    </script>
+  </body>
+</html>
